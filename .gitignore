@@ -1,0 +1,23 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.env
+
+# Secrets and credentials
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstategit
+*.tfstate.*
+"@ | Set-Content .gitignore
+
+# Terraform state and variables
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
