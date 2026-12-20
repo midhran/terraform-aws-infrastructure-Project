@@ -21,7 +21,7 @@ HTML = """
     <title>Employee Management System - Version 2</title>
 </head>
 <body>
-    <h1>Employee Management System</h1>
+    <h1>Employee Management System - Version 2</h1>
 
     <form method="POST" action="/add">
         <input name="employee_name" placeholder="Employee Name" required>
